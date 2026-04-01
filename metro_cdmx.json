@@ -1,0 +1,1786 @@
+{
+  "grafo": {
+    "Observatorio": [
+      [
+        "Tacubaya",
+        "L1"
+      ]
+    ],
+    "Tacubaya": [
+      [
+        "Observatorio",
+        "L1"
+      ],
+      [
+        "Juanacatlán",
+        "L1"
+      ],
+      [
+        "Constituyentes",
+        "L7"
+      ],
+      [
+        "San Pedro de los Pinos",
+        "L7"
+      ],
+      [
+        "Patriotismo",
+        "L9"
+      ]
+    ],
+    "Juanacatlán": [
+      [
+        "Tacubaya",
+        "L1"
+      ],
+      [
+        "Chapultepec",
+        "L1"
+      ]
+    ],
+    "Chapultepec": [
+      [
+        "Juanacatlán",
+        "L1"
+      ],
+      [
+        "Sevilla",
+        "L1"
+      ]
+    ],
+    "Sevilla": [
+      [
+        "Chapultepec",
+        "L1"
+      ],
+      [
+        "Insurgentes",
+        "L1"
+      ]
+    ],
+    "Insurgentes": [
+      [
+        "Sevilla",
+        "L1"
+      ],
+      [
+        "Cuauhtémoc",
+        "L1"
+      ]
+    ],
+    "Cuauhtémoc": [
+      [
+        "Insurgentes",
+        "L1"
+      ],
+      [
+        "Balderas",
+        "L1"
+      ]
+    ],
+    "Balderas": [
+      [
+        "Cuauhtémoc",
+        "L1"
+      ],
+      [
+        "Salto del Agua",
+        "L1"
+      ],
+      [
+        "Juárez",
+        "L3"
+      ],
+      [
+        "Niños Héroes",
+        "L3"
+      ]
+    ],
+    "Salto del Agua": [
+      [
+        "Balderas",
+        "L1"
+      ],
+      [
+        "Isabel la Católica",
+        "L1"
+      ],
+      [
+        "San Juan de Letrán",
+        "L8"
+      ],
+      [
+        "Doctores",
+        "L8"
+      ]
+    ],
+    "Isabel la Católica": [
+      [
+        "Salto del Agua",
+        "L1"
+      ],
+      [
+        "Pino Suárez",
+        "L1"
+      ]
+    ],
+    "Pino Suárez": [
+      [
+        "Isabel la Católica",
+        "L1"
+      ],
+      [
+        "Merced",
+        "L1"
+      ],
+      [
+        "Zócalo",
+        "L2"
+      ],
+      [
+        "San Antonio Abad",
+        "L2"
+      ]
+    ],
+    "Merced": [
+      [
+        "Pino Suárez",
+        "L1"
+      ],
+      [
+        "Candelaria",
+        "L1"
+      ]
+    ],
+    "Candelaria": [
+      [
+        "Merced",
+        "L1"
+      ],
+      [
+        "San Lázaro",
+        "L1"
+      ],
+      [
+        "Morelos",
+        "L4"
+      ],
+      [
+        "Fray Servando",
+        "L4"
+      ]
+    ],
+    "San Lázaro": [
+      [
+        "Candelaria",
+        "L1"
+      ],
+      [
+        "Moctezuma",
+        "L1"
+      ],
+      [
+        "Ricardo Flores Magón",
+        "LB"
+      ],
+      [
+        "Morelos",
+        "LB"
+      ]
+    ],
+    "Moctezuma": [
+      [
+        "San Lázaro",
+        "L1"
+      ],
+      [
+        "Balbuena",
+        "L1"
+      ]
+    ],
+    "Balbuena": [
+      [
+        "Moctezuma",
+        "L1"
+      ],
+      [
+        "Boulevard Puerto Aéreo",
+        "L1"
+      ]
+    ],
+    "Boulevard Puerto Aéreo": [
+      [
+        "Balbuena",
+        "L1"
+      ],
+      [
+        "Gómez Farías",
+        "L1"
+      ]
+    ],
+    "Gómez Farías": [
+      [
+        "Boulevard Puerto Aéreo",
+        "L1"
+      ],
+      [
+        "Zaragoza",
+        "L1"
+      ]
+    ],
+    "Zaragoza": [
+      [
+        "Gómez Farías",
+        "L1"
+      ],
+      [
+        "Pantitlán",
+        "L1"
+      ]
+    ],
+    "Pantitlán": [
+      [
+        "Zaragoza",
+        "L1"
+      ],
+      [
+        "Hangares",
+        "L5"
+      ],
+      [
+        "Puebla",
+        "L9"
+      ],
+      [
+        "Agrícola Oriental",
+        "LA"
+      ]
+    ],
+    "Cuatro Caminos": [
+      [
+        "Panteones",
+        "L2"
+      ]
+    ],
+    "Panteones": [
+      [
+        "Cuatro Caminos",
+        "L2"
+      ],
+      [
+        "Tacuba",
+        "L2"
+      ]
+    ],
+    "Tacuba": [
+      [
+        "Panteones",
+        "L2"
+      ],
+      [
+        "Cuitláhuac",
+        "L2"
+      ],
+      [
+        "Refinería",
+        "L7"
+      ],
+      [
+        "San Joaquín",
+        "L7"
+      ]
+    ],
+    "Cuitláhuac": [
+      [
+        "Tacuba",
+        "L2"
+      ],
+      [
+        "Popotla",
+        "L2"
+      ]
+    ],
+    "Popotla": [
+      [
+        "Cuitláhuac",
+        "L2"
+      ],
+      [
+        "Colegio Militar",
+        "L2"
+      ]
+    ],
+    "Colegio Militar": [
+      [
+        "Popotla",
+        "L2"
+      ],
+      [
+        "Normal",
+        "L2"
+      ]
+    ],
+    "Normal": [
+      [
+        "Colegio Militar",
+        "L2"
+      ],
+      [
+        "San Cosme",
+        "L2"
+      ]
+    ],
+    "San Cosme": [
+      [
+        "Normal",
+        "L2"
+      ],
+      [
+        "Revolución",
+        "L2"
+      ]
+    ],
+    "Revolución": [
+      [
+        "San Cosme",
+        "L2"
+      ],
+      [
+        "Hidalgo",
+        "L2"
+      ]
+    ],
+    "Hidalgo": [
+      [
+        "Revolución",
+        "L2"
+      ],
+      [
+        "Bellas Artes",
+        "L2"
+      ],
+      [
+        "Guerrero",
+        "L3"
+      ],
+      [
+        "Juárez",
+        "L3"
+      ]
+    ],
+    "Bellas Artes": [
+      [
+        "Hidalgo",
+        "L2"
+      ],
+      [
+        "Allende",
+        "L2"
+      ],
+      [
+        "Garibaldi",
+        "L8"
+      ],
+      [
+        "San Juan de Letrán",
+        "L8"
+      ]
+    ],
+    "Allende": [
+      [
+        "Bellas Artes",
+        "L2"
+      ],
+      [
+        "Zócalo",
+        "L2"
+      ]
+    ],
+    "Zócalo": [
+      [
+        "Allende",
+        "L2"
+      ],
+      [
+        "Pino Suárez",
+        "L2"
+      ]
+    ],
+    "San Antonio Abad": [
+      [
+        "Pino Suárez",
+        "L2"
+      ],
+      [
+        "Chabacano",
+        "L2"
+      ]
+    ],
+    "Chabacano": [
+      [
+        "San Antonio Abad",
+        "L2"
+      ],
+      [
+        "Viaducto",
+        "L2"
+      ],
+      [
+        "Obrera",
+        "L8"
+      ],
+      [
+        "La Viga",
+        "L8"
+      ],
+      [
+        "Lázaro Cárdenas",
+        "L9"
+      ],
+      [
+        "Jamaica",
+        "L9"
+      ]
+    ],
+    "Viaducto": [
+      [
+        "Chabacano",
+        "L2"
+      ],
+      [
+        "Xola",
+        "L2"
+      ]
+    ],
+    "Xola": [
+      [
+        "Viaducto",
+        "L2"
+      ],
+      [
+        "Villa de Cortés",
+        "L2"
+      ]
+    ],
+    "Villa de Cortés": [
+      [
+        "Xola",
+        "L2"
+      ],
+      [
+        "Nativitas",
+        "L2"
+      ]
+    ],
+    "Nativitas": [
+      [
+        "Villa de Cortés",
+        "L2"
+      ],
+      [
+        "Portales",
+        "L2"
+      ]
+    ],
+    "Portales": [
+      [
+        "Nativitas",
+        "L2"
+      ],
+      [
+        "Ermita",
+        "L2"
+      ]
+    ],
+    "Ermita": [
+      [
+        "Portales",
+        "L2"
+      ],
+      [
+        "General Anaya",
+        "L2"
+      ],
+      [
+        "Eje Central",
+        "L12"
+      ],
+      [
+        "Mexicaltzingo",
+        "L12"
+      ]
+    ],
+    "General Anaya": [
+      [
+        "Ermita",
+        "L2"
+      ],
+      [
+        "Tasqueña",
+        "L2"
+      ]
+    ],
+    "Tasqueña": [
+      [
+        "General Anaya",
+        "L2"
+      ]
+    ],
+    "Indios Verdes": [
+      [
+        "Deportivo 18 de Marzo",
+        "L3"
+      ]
+    ],
+    "Deportivo 18 de Marzo": [
+      [
+        "Indios Verdes",
+        "L3"
+      ],
+      [
+        "Potrero",
+        "L3"
+      ],
+      [
+        "Lindavista",
+        "L6"
+      ],
+      [
+        "La Villa-Basílica",
+        "L6"
+      ]
+    ],
+    "Potrero": [
+      [
+        "Deportivo 18 de Marzo",
+        "L3"
+      ],
+      [
+        "La Raza",
+        "L3"
+      ]
+    ],
+    "La Raza": [
+      [
+        "Potrero",
+        "L3"
+      ],
+      [
+        "Tlatelolco",
+        "L3"
+      ],
+      [
+        "Autobuses del Norte",
+        "L5"
+      ],
+      [
+        "Misterios",
+        "L5"
+      ]
+    ],
+    "Tlatelolco": [
+      [
+        "La Raza",
+        "L3"
+      ],
+      [
+        "Guerrero",
+        "L3"
+      ]
+    ],
+    "Guerrero": [
+      [
+        "Tlatelolco",
+        "L3"
+      ],
+      [
+        "Hidalgo",
+        "L3"
+      ],
+      [
+        "Garibaldi",
+        "LB"
+      ],
+      [
+        "Buenavista",
+        "LB"
+      ]
+    ],
+    "Juárez": [
+      [
+        "Hidalgo",
+        "L3"
+      ],
+      [
+        "Balderas",
+        "L3"
+      ]
+    ],
+    "Niños Héroes": [
+      [
+        "Balderas",
+        "L3"
+      ],
+      [
+        "Hospital General",
+        "L3"
+      ]
+    ],
+    "Hospital General": [
+      [
+        "Niños Héroes",
+        "L3"
+      ],
+      [
+        "Centro Médico",
+        "L3"
+      ]
+    ],
+    "Centro Médico": [
+      [
+        "Hospital General",
+        "L3"
+      ],
+      [
+        "Etiopía",
+        "L3"
+      ],
+      [
+        "Chilpancingo",
+        "L9"
+      ],
+      [
+        "Lázaro Cárdenas",
+        "L9"
+      ]
+    ],
+    "Etiopía": [
+      [
+        "Centro Médico",
+        "L3"
+      ],
+      [
+        "Eugenia",
+        "L3"
+      ]
+    ],
+    "Eugenia": [
+      [
+        "Etiopía",
+        "L3"
+      ],
+      [
+        "División del Norte",
+        "L3"
+      ]
+    ],
+    "División del Norte": [
+      [
+        "Eugenia",
+        "L3"
+      ],
+      [
+        "Zapata",
+        "L3"
+      ]
+    ],
+    "Zapata": [
+      [
+        "División del Norte",
+        "L3"
+      ],
+      [
+        "Coyoacán",
+        "L3"
+      ],
+      [
+        "Hospital 20 de Noviembre",
+        "L12"
+      ],
+      [
+        "Parque de los Venados",
+        "L12"
+      ]
+    ],
+    "Coyoacán": [
+      [
+        "Zapata",
+        "L3"
+      ],
+      [
+        "Viveros",
+        "L3"
+      ]
+    ],
+    "Viveros": [
+      [
+        "Coyoacán",
+        "L3"
+      ],
+      [
+        "Miguel Ángel de Quevedo",
+        "L3"
+      ]
+    ],
+    "Miguel Ángel de Quevedo": [
+      [
+        "Viveros",
+        "L3"
+      ],
+      [
+        "Copilco",
+        "L3"
+      ]
+    ],
+    "Copilco": [
+      [
+        "Miguel Ángel de Quevedo",
+        "L3"
+      ],
+      [
+        "Universidad",
+        "L3"
+      ]
+    ],
+    "Universidad": [
+      [
+        "Copilco",
+        "L3"
+      ]
+    ],
+    "Martín Carrera": [
+      [
+        "Talismán",
+        "L4"
+      ],
+      [
+        "La Villa-Basílica",
+        "L6"
+      ]
+    ],
+    "Talismán": [
+      [
+        "Martín Carrera",
+        "L4"
+      ],
+      [
+        "Bondojito",
+        "L4"
+      ]
+    ],
+    "Bondojito": [
+      [
+        "Talismán",
+        "L4"
+      ],
+      [
+        "Consulado",
+        "L4"
+      ]
+    ],
+    "Consulado": [
+      [
+        "Bondojito",
+        "L4"
+      ],
+      [
+        "Canal del Norte",
+        "L4"
+      ],
+      [
+        "Valle Gómez",
+        "L5"
+      ],
+      [
+        "Eduardo Molina",
+        "L5"
+      ]
+    ],
+    "Canal del Norte": [
+      [
+        "Consulado",
+        "L4"
+      ],
+      [
+        "Morelos",
+        "L4"
+      ]
+    ],
+    "Morelos": [
+      [
+        "Canal del Norte",
+        "L4"
+      ],
+      [
+        "Candelaria",
+        "L4"
+      ],
+      [
+        "San Lázaro",
+        "LB"
+      ],
+      [
+        "Tepito",
+        "LB"
+      ]
+    ],
+    "Fray Servando": [
+      [
+        "Candelaria",
+        "L4"
+      ],
+      [
+        "Jamaica",
+        "L4"
+      ]
+    ],
+    "Jamaica": [
+      [
+        "Fray Servando",
+        "L4"
+      ],
+      [
+        "Santa Anita",
+        "L4"
+      ],
+      [
+        "Chabacano",
+        "L9"
+      ],
+      [
+        "Mixiuhca",
+        "L9"
+      ]
+    ],
+    "Santa Anita": [
+      [
+        "Jamaica",
+        "L4"
+      ],
+      [
+        "La Viga",
+        "L8"
+      ],
+      [
+        "Coyuya",
+        "L8"
+      ]
+    ],
+    "Politécnico": [
+      [
+        "Instituto del Petróleo",
+        "L5"
+      ]
+    ],
+    "Instituto del Petróleo": [
+      [
+        "Politécnico",
+        "L5"
+      ],
+      [
+        "Autobuses del Norte",
+        "L5"
+      ],
+      [
+        "Vallejo",
+        "L6"
+      ],
+      [
+        "Lindavista",
+        "L6"
+      ]
+    ],
+    "Autobuses del Norte": [
+      [
+        "Instituto del Petróleo",
+        "L5"
+      ],
+      [
+        "La Raza",
+        "L5"
+      ]
+    ],
+    "Misterios": [
+      [
+        "La Raza",
+        "L5"
+      ],
+      [
+        "Valle Gómez",
+        "L5"
+      ]
+    ],
+    "Valle Gómez": [
+      [
+        "Misterios",
+        "L5"
+      ],
+      [
+        "Consulado",
+        "L5"
+      ]
+    ],
+    "Eduardo Molina": [
+      [
+        "Consulado",
+        "L5"
+      ],
+      [
+        "Aragón",
+        "L5"
+      ]
+    ],
+    "Aragón": [
+      [
+        "Eduardo Molina",
+        "L5"
+      ],
+      [
+        "Oceanía",
+        "L5"
+      ]
+    ],
+    "Oceanía": [
+      [
+        "Aragón",
+        "L5"
+      ],
+      [
+        "Terminal Aérea",
+        "L5"
+      ]
+    ],
+    "Terminal Aérea": [
+      [
+        "Oceanía",
+        "L5"
+      ],
+      [
+        "Hangares",
+        "L5"
+      ]
+    ],
+    "Hangares": [
+      [
+        "Terminal Aérea",
+        "L5"
+      ],
+      [
+        "Pantitlán",
+        "L5"
+      ]
+    ],
+    "El Rosario": [
+      [
+        "Tezozómoc",
+        "L6"
+      ],
+      [
+        "Aquiles Serdán",
+        "L7"
+      ]
+    ],
+    "Tezozómoc": [
+      [
+        "El Rosario",
+        "L6"
+      ],
+      [
+        "Azcapotzalco",
+        "L6"
+      ]
+    ],
+    "Azcapotzalco": [
+      [
+        "Tezozómoc",
+        "L6"
+      ],
+      [
+        "Ferrería",
+        "L6"
+      ]
+    ],
+    "Ferrería": [
+      [
+        "Azcapotzalco",
+        "L6"
+      ],
+      [
+        "Norte 45",
+        "L6"
+      ]
+    ],
+    "Norte 45": [
+      [
+        "Ferrería",
+        "L6"
+      ],
+      [
+        "Vallejo",
+        "L6"
+      ]
+    ],
+    "Vallejo": [
+      [
+        "Norte 45",
+        "L6"
+      ],
+      [
+        "Instituto del Petróleo",
+        "L6"
+      ]
+    ],
+    "Lindavista": [
+      [
+        "Instituto del Petróleo",
+        "L6"
+      ],
+      [
+        "Deportivo 18 de Marzo",
+        "L6"
+      ]
+    ],
+    "La Villa-Basílica": [
+      [
+        "Deportivo 18 de Marzo",
+        "L6"
+      ],
+      [
+        "Martín Carrera",
+        "L6"
+      ]
+    ],
+    "Aquiles Serdán": [
+      [
+        "El Rosario",
+        "L7"
+      ],
+      [
+        "Camarones",
+        "L7"
+      ]
+    ],
+    "Camarones": [
+      [
+        "Aquiles Serdán",
+        "L7"
+      ],
+      [
+        "Refinería",
+        "L7"
+      ]
+    ],
+    "Refinería": [
+      [
+        "Camarones",
+        "L7"
+      ],
+      [
+        "Tacuba",
+        "L7"
+      ]
+    ],
+    "San Joaquín": [
+      [
+        "Tacuba",
+        "L7"
+      ],
+      [
+        "Polanco",
+        "L7"
+      ]
+    ],
+    "Polanco": [
+      [
+        "San Joaquín",
+        "L7"
+      ],
+      [
+        "Auditorio",
+        "L7"
+      ]
+    ],
+    "Auditorio": [
+      [
+        "Polanco",
+        "L7"
+      ],
+      [
+        "Constituyentes",
+        "L7"
+      ]
+    ],
+    "Constituyentes": [
+      [
+        "Auditorio",
+        "L7"
+      ],
+      [
+        "Tacubaya",
+        "L7"
+      ]
+    ],
+    "San Pedro de los Pinos": [
+      [
+        "Tacubaya",
+        "L7"
+      ],
+      [
+        "San Antonio",
+        "L7"
+      ]
+    ],
+    "San Antonio": [
+      [
+        "San Pedro de los Pinos",
+        "L7"
+      ],
+      [
+        "Mixcoac",
+        "L7"
+      ]
+    ],
+    "Mixcoac": [
+      [
+        "San Antonio",
+        "L7"
+      ],
+      [
+        "Barranca del Muerto",
+        "L7"
+      ],
+      [
+        "Insurgentes Sur",
+        "L12"
+      ]
+    ],
+    "Barranca del Muerto": [
+      [
+        "Mixcoac",
+        "L7"
+      ]
+    ],
+    "Garibaldi": [
+      [
+        "Bellas Artes",
+        "L8"
+      ],
+      [
+        "Lagunilla",
+        "LB"
+      ],
+      [
+        "Guerrero",
+        "LB"
+      ]
+    ],
+    "San Juan de Letrán": [
+      [
+        "Bellas Artes",
+        "L8"
+      ],
+      [
+        "Salto del Agua",
+        "L8"
+      ]
+    ],
+    "Doctores": [
+      [
+        "Salto del Agua",
+        "L8"
+      ],
+      [
+        "Obrera",
+        "L8"
+      ]
+    ],
+    "Obrera": [
+      [
+        "Doctores",
+        "L8"
+      ],
+      [
+        "Chabacano",
+        "L8"
+      ]
+    ],
+    "La Viga": [
+      [
+        "Chabacano",
+        "L8"
+      ],
+      [
+        "Santa Anita",
+        "L8"
+      ]
+    ],
+    "Coyuya": [
+      [
+        "Santa Anita",
+        "L8"
+      ],
+      [
+        "Iztacalco",
+        "L8"
+      ]
+    ],
+    "Iztacalco": [
+      [
+        "Coyuya",
+        "L8"
+      ],
+      [
+        "Apatlaco",
+        "L8"
+      ]
+    ],
+    "Apatlaco": [
+      [
+        "Iztacalco",
+        "L8"
+      ],
+      [
+        "Aculco",
+        "L8"
+      ]
+    ],
+    "Aculco": [
+      [
+        "Apatlaco",
+        "L8"
+      ],
+      [
+        "Escuadrón 201",
+        "L8"
+      ]
+    ],
+    "Escuadrón 201": [
+      [
+        "Aculco",
+        "L8"
+      ],
+      [
+        "Atlalilco",
+        "L8"
+      ]
+    ],
+    "Atlalilco": [
+      [
+        "Escuadrón 201",
+        "L8"
+      ],
+      [
+        "Iztapalapa",
+        "L8"
+      ],
+      [
+        "Mexicaltzingo",
+        "L12"
+      ],
+      [
+        "Culhuacán",
+        "L12"
+      ]
+    ],
+    "Iztapalapa": [
+      [
+        "Atlalilco",
+        "L8"
+      ],
+      [
+        "Cerro de la Estrella",
+        "L8"
+      ]
+    ],
+    "Cerro de la Estrella": [
+      [
+        "Iztapalapa",
+        "L8"
+      ],
+      [
+        "UAM-I",
+        "L8"
+      ]
+    ],
+    "UAM-I": [
+      [
+        "Cerro de la Estrella",
+        "L8"
+      ],
+      [
+        "Constitución de 1917",
+        "L8"
+      ]
+    ],
+    "Constitución de 1917": [
+      [
+        "UAM-I",
+        "L8"
+      ]
+    ],
+    "Patriotismo": [
+      [
+        "Tacubaya",
+        "L9"
+      ],
+      [
+        "Chilpancingo",
+        "L9"
+      ]
+    ],
+    "Chilpancingo": [
+      [
+        "Patriotismo",
+        "L9"
+      ],
+      [
+        "Centro Médico",
+        "L9"
+      ]
+    ],
+    "Lázaro Cárdenas": [
+      [
+        "Centro Médico",
+        "L9"
+      ],
+      [
+        "Chabacano",
+        "L9"
+      ]
+    ],
+    "Mixiuhca": [
+      [
+        "Jamaica",
+        "L9"
+      ],
+      [
+        "Velódromo",
+        "L9"
+      ]
+    ],
+    "Velódromo": [
+      [
+        "Mixiuhca",
+        "L9"
+      ],
+      [
+        "Ciudad Deportiva",
+        "L9"
+      ]
+    ],
+    "Ciudad Deportiva": [
+      [
+        "Velódromo",
+        "L9"
+      ],
+      [
+        "Puebla",
+        "L9"
+      ]
+    ],
+    "Puebla": [
+      [
+        "Ciudad Deportiva",
+        "L9"
+      ],
+      [
+        "Pantitlán",
+        "L9"
+      ]
+    ],
+    "Agrícola Oriental": [
+      [
+        "Pantitlán",
+        "LA"
+      ],
+      [
+        "Canal de San Juan",
+        "LA"
+      ]
+    ],
+    "Canal de San Juan": [
+      [
+        "Agrícola Oriental",
+        "LA"
+      ],
+      [
+        "Tepalcates",
+        "LA"
+      ]
+    ],
+    "Tepalcates": [
+      [
+        "Canal de San Juan",
+        "LA"
+      ],
+      [
+        "Guelatao",
+        "LA"
+      ]
+    ],
+    "Guelatao": [
+      [
+        "Tepalcates",
+        "LA"
+      ],
+      [
+        "Peñón Viejo",
+        "LA"
+      ]
+    ],
+    "Peñón Viejo": [
+      [
+        "Guelatao",
+        "LA"
+      ],
+      [
+        "Acatitla",
+        "LA"
+      ]
+    ],
+    "Acatitla": [
+      [
+        "Peñón Viejo",
+        "LA"
+      ],
+      [
+        "Santa Marta",
+        "LA"
+      ]
+    ],
+    "Santa Marta": [
+      [
+        "Acatitla",
+        "LA"
+      ],
+      [
+        "Los Reyes",
+        "LA"
+      ]
+    ],
+    "Los Reyes": [
+      [
+        "Santa Marta",
+        "LA"
+      ],
+      [
+        "La Paz",
+        "LA"
+      ]
+    ],
+    "La Paz": [
+      [
+        "Los Reyes",
+        "LA"
+      ]
+    ],
+    "Ciudad Azteca": [
+      [
+        "Plaza Aragón",
+        "LB"
+      ]
+    ],
+    "Plaza Aragón": [
+      [
+        "Ciudad Azteca",
+        "LB"
+      ],
+      [
+        "Olímpica",
+        "LB"
+      ]
+    ],
+    "Olímpica": [
+      [
+        "Plaza Aragón",
+        "LB"
+      ],
+      [
+        "Ecatepec",
+        "LB"
+      ]
+    ],
+    "Ecatepec": [
+      [
+        "Olímpica",
+        "LB"
+      ],
+      [
+        "Múzquiz",
+        "LB"
+      ]
+    ],
+    "Múzquiz": [
+      [
+        "Ecatepec",
+        "LB"
+      ],
+      [
+        "Río de los Remedios",
+        "LB"
+      ]
+    ],
+    "Río de los Remedios": [
+      [
+        "Múzquiz",
+        "LB"
+      ],
+      [
+        "Impulsora",
+        "LB"
+      ]
+    ],
+    "Impulsora": [
+      [
+        "Río de los Remedios",
+        "LB"
+      ],
+      [
+        "Nezahualcóyotl",
+        "LB"
+      ]
+    ],
+    "Nezahualcóyotl": [
+      [
+        "Impulsora",
+        "LB"
+      ],
+      [
+        "Villa de Aragón",
+        "LB"
+      ]
+    ],
+    "Villa de Aragón": [
+      [
+        "Nezahualcóyotl",
+        "LB"
+      ],
+      [
+        "Bosque de Aragón",
+        "LB"
+      ]
+    ],
+    "Bosque de Aragón": [
+      [
+        "Villa de Aragón",
+        "LB"
+      ],
+      [
+        "Deportivo Oceanía",
+        "LB"
+      ]
+    ],
+    "Deportivo Oceanía": [
+      [
+        "Bosque de Aragón",
+        "LB"
+      ],
+      [
+        "Romero Rubio",
+        "LB"
+      ]
+    ],
+    "Romero Rubio": [
+      [
+        "Deportivo Oceanía",
+        "LB"
+      ],
+      [
+        "Ricardo Flores Magón",
+        "LB"
+      ]
+    ],
+    "Ricardo Flores Magón": [
+      [
+        "Romero Rubio",
+        "LB"
+      ],
+      [
+        "San Lázaro",
+        "LB"
+      ]
+    ],
+    "Tepito": [
+      [
+        "Morelos",
+        "LB"
+      ],
+      [
+        "Lagunilla",
+        "LB"
+      ]
+    ],
+    "Lagunilla": [
+      [
+        "Tepito",
+        "LB"
+      ],
+      [
+        "Garibaldi",
+        "LB"
+      ]
+    ],
+    "Buenavista": [
+      [
+        "Guerrero",
+        "LB"
+      ]
+    ],
+    "Insurgentes Sur": [
+      [
+        "Mixcoac",
+        "L12"
+      ],
+      [
+        "Hospital 20 de Noviembre",
+        "L12"
+      ]
+    ],
+    "Hospital 20 de Noviembre": [
+      [
+        "Insurgentes Sur",
+        "L12"
+      ],
+      [
+        "Zapata",
+        "L12"
+      ]
+    ],
+    "Parque de los Venados": [
+      [
+        "Zapata",
+        "L12"
+      ],
+      [
+        "Eje Central",
+        "L12"
+      ]
+    ],
+    "Eje Central": [
+      [
+        "Parque de los Venados",
+        "L12"
+      ],
+      [
+        "Ermita",
+        "L12"
+      ]
+    ],
+    "Mexicaltzingo": [
+      [
+        "Ermita",
+        "L12"
+      ],
+      [
+        "Atlalilco",
+        "L12"
+      ]
+    ],
+    "Culhuacán": [
+      [
+        "Atlalilco",
+        "L12"
+      ],
+      [
+        "San Andrés Tomatlán",
+        "L12"
+      ]
+    ],
+    "San Andrés Tomatlán": [
+      [
+        "Culhuacán",
+        "L12"
+      ],
+      [
+        "Lomas Estrella",
+        "L12"
+      ]
+    ],
+    "Lomas Estrella": [
+      [
+        "San Andrés Tomatlán",
+        "L12"
+      ],
+      [
+        "Calle 11",
+        "L12"
+      ]
+    ],
+    "Calle 11": [
+      [
+        "Lomas Estrella",
+        "L12"
+      ],
+      [
+        "Periférico Oriente",
+        "L12"
+      ]
+    ],
+    "Periférico Oriente": [
+      [
+        "Calle 11",
+        "L12"
+      ],
+      [
+        "Tezonco",
+        "L12"
+      ]
+    ],
+    "Tezonco": [
+      [
+        "Periférico Oriente",
+        "L12"
+      ],
+      [
+        "Olivos",
+        "L12"
+      ]
+    ],
+    "Olivos": [
+      [
+        "Tezonco",
+        "L12"
+      ],
+      [
+        "Nopalera",
+        "L12"
+      ]
+    ],
+    "Nopalera": [
+      [
+        "Olivos",
+        "L12"
+      ],
+      [
+        "Zapotitlán",
+        "L12"
+      ]
+    ],
+    "Zapotitlán": [
+      [
+        "Nopalera",
+        "L12"
+      ],
+      [
+        "Tlaltenco",
+        "L12"
+      ]
+    ],
+    "Tlaltenco": [
+      [
+        "Zapotitlán",
+        "L12"
+      ],
+      [
+        "Tláhuac",
+        "L12"
+      ]
+    ],
+    "Tláhuac": [
+      [
+        "Tlaltenco",
+        "L12"
+      ]
+    ]
+  }
+}
